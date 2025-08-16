@@ -1,0 +1,100 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Ivan\\Desktop\\Exam\\StorySpoiler\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4C039D36-A579-486D-9C87-E21318A3393C}|StorySpoiler\\StorySpoiler.csproj|c:\\users\\ivan\\desktop\\exam\\storyspoiler\\storyspoiler\\storyspoilertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C039D36-A579-486D-9C87-E21318A3393C}|StorySpoiler\\StorySpoiler.csproj|solutionrelative:storyspoiler\\storyspoilertests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C039D36-A579-486D-9C87-E21318A3393C}|StorySpoiler\\StorySpoiler.csproj|c:\\users\\ivan\\desktop\\exam\\storyspoiler\\storyspoiler\\models\\apiresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C039D36-A579-486D-9C87-E21318A3393C}|StorySpoiler\\StorySpoiler.csproj|solutionrelative:storyspoiler\\models\\apiresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C039D36-A579-486D-9C87-E21318A3393C}|StorySpoiler\\StorySpoiler.csproj|c:\\users\\ivan\\desktop\\exam\\storyspoiler\\storyspoiler\\models\\storydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C039D36-A579-486D-9C87-E21318A3393C}|StorySpoiler\\StorySpoiler.csproj|solutionrelative:storyspoiler\\models\\storydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C039D36-A579-486D-9C87-E21318A3393C}|StorySpoiler\\StorySpoiler.csproj|c:\\users\\ivan\\desktop\\exam\\storyspoiler\\storyspoiler\\storyspoiler.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{4C039D36-A579-486D-9C87-E21318A3393C}|StorySpoiler\\StorySpoiler.csproj|solutionrelative:storyspoiler\\storyspoiler.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "StoryDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Ivan\\Desktop\\Exam\\StorySpoiler\\StorySpoiler\\Models\\StoryDTO.cs",
+              "RelativeDocumentMoniker": "StorySpoiler\\Models\\StoryDTO.cs",
+              "ToolTip": "C:\\Users\\Ivan\\Desktop\\Exam\\StorySpoiler\\StorySpoiler\\Models\\StoryDTO.cs",
+              "RelativeToolTip": "StorySpoiler\\Models\\StoryDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T06:10:07.754Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ApiResponseDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Ivan\\Desktop\\Exam\\StorySpoiler\\StorySpoiler\\Models\\ApiResponseDTO.cs",
+              "RelativeDocumentMoniker": "StorySpoiler\\Models\\ApiResponseDTO.cs",
+              "ToolTip": "C:\\Users\\Ivan\\Desktop\\Exam\\StorySpoiler\\StorySpoiler\\Models\\ApiResponseDTO.cs",
+              "RelativeToolTip": "StorySpoiler\\Models\\ApiResponseDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T06:09:41.177Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "StorySpoiler",
+              "DocumentMoniker": "C:\\Users\\Ivan\\Desktop\\Exam\\StorySpoiler\\StorySpoiler\\StorySpoiler.csproj",
+              "RelativeDocumentMoniker": "StorySpoiler\\StorySpoiler.csproj",
+              "ToolTip": "C:\\Users\\Ivan\\Desktop\\Exam\\StorySpoiler\\StorySpoiler\\StorySpoiler.csproj",
+              "RelativeToolTip": "StorySpoiler\\StorySpoiler.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-08-16T06:06:18.397Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StorySpoilerTests.cs",
+              "DocumentMoniker": "C:\\Users\\Ivan\\Desktop\\Exam\\StorySpoiler\\StorySpoiler\\StorySpoilerTests.cs",
+              "RelativeDocumentMoniker": "StorySpoiler\\StorySpoilerTests.cs",
+              "ToolTip": "C:\\Users\\Ivan\\Desktop\\Exam\\StorySpoiler\\StorySpoiler\\StorySpoilerTests.cs",
+              "RelativeToolTip": "StorySpoiler\\StorySpoilerTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-16T06:05:55.943Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
